@@ -35,7 +35,7 @@ To consistently practice LeetCode, improve problem-solving skills, and build a s
 
 ---
 
-**Language:** C++
+**Language:** C++ and Python3
 
 
 **Platform:** LeetCode
