@@ -37,5 +37,4 @@ To consistently practice LeetCode, improve problem-solving skills, and build a s
 
 **Language:** C++
 **Platform:** LeetCode
-# LeetCode
-This repository is managed by LeetPush extension: https://github.com/LeetPushExtension/LeetPush
+
